@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Bin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>♻️ Smart Bin Dashboard</h1>
+    <p>AI Waste Classification System</p>
+  </header>
+
+  <!-- ===== Main Content ===== -->
+  <main>
+
+    <!-- ===== Stats Cards ===== -->
+    <section class="cards">
+      <div class="card">
+        <h3>Total Detections</h3>
+        <p id="total">0</p>
+      </div>
+    </section>
+
+    <!-- ===== Charts (Side by Side) ===== -->
+    <section class="charts-container">
+
+      <div class="chart-box">
+        <h2>Detections per Class</h2>
+        <canvas id="statsChart"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h2>Class Distribution</h2>
+        <canvas id="donutChart"></canvas>
+      </div>
+
+    </section>
+
+    <!-- ===== Table ===== -->
+    <section class="table-section">
+      <h2>Latest Detections</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Class</th>
+            <th>Confidence</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
